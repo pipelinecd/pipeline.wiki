@@ -44,8 +44,8 @@ Pipeline definition:
         prepare scm {
             file('.gitconfig') << '''
                 [user]
-                name = ${scm.latest.username}
-                email = ${scm.latest.email}
+                    name = ${scm.latest.username}
+                    email = ${scm.latest.email}
             '''
             file('.ssh/id_rsa') << '${scm.latest.key.private}'
         }
